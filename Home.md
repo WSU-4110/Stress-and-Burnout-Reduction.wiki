@@ -1,4 +1,4 @@
-**Welcome to the Stress-and-Burnout-Reduction wiki!**
+# **Welcome to the Stress-and-Burnout-Reduction wiki!**
 An online website and forum to help you de-stress.
 
 # Members:
