@@ -12,6 +12,6 @@
 * Created main home page
 * Created empty forum page
 ## Progress Going Forward
-* Start UML diagram as a group
+* Start use-case diagram as a group
 * Continue working on login and profile functions
 * Implement some method of forum page creation
