@@ -1,1 +1,10 @@
-tbd
+# Sprint 1 Planning and Meetings
+## Basic Plan
+* Create basic webpages to implement javascript programs and functions
+* Create a basic theme and layout for the website
+## Tasks
+* Noah - Continue working on login and profile services
+* Jesse - Begin working on implementation for cloudflare and peer to peer networking
+* Deboshree - Start work on progress tracker and dashboard
+* Carlos - Begin creating and sourcing videos and articles
+* Ali - Researching challenges and streaks ideas and basic implementation
