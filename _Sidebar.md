@@ -1,7 +1,7 @@
 # Home
 
-# Sprint Plans
+## Sprint Plans
 
-# Sprint Backlogs
+## Sprint Backlogs
 
-# Scrum Meetings
+## Scrum Meetings
