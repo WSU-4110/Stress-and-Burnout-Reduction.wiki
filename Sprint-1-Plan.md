@@ -5,7 +5,7 @@
 ## Feature Progress
 * Noah - FR16, FR14, FR1
 * Jesse - FR16
-* Deboshree - FR12
+* Deboshree - FR12, FR2
 * Carlos - FR3
 * Ali - FR8
 ## Tasks
