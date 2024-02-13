@@ -1,7 +1,7 @@
 # Home
 [Home](https://github.com/WSU-4110/Stress-and-Burnout-Reduction/wiki)
 ## Sprint Plans
-[Sprint 1 Plan](https://github.com/WSU-4110/Stress-and-Burnout-Reduction/wiki/Sprint-1-Plan)
+* [Sprint 1 Plan](https://github.com/WSU-4110/Stress-and-Burnout-Reduction/wiki/Sprint-1-Plan)
 ## Sprint Backlogs
 
 ## Scrum Meetings
