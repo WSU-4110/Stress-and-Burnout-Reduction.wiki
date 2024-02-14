@@ -11,6 +11,6 @@
 ## Tasks
 * Noah - Continue working on login and profile services
 * Jesse - Begin working on implementation for cloudflare and peer to peer networking
-* Deboshree - Start work on progress tracker and dashboard
+* Deboshree - Start work on article page and dashboard
 * Carlos - Begin creating and sourcing videos and articles
 * Ali - Researching challenges and streaks ideas and basic implementation
