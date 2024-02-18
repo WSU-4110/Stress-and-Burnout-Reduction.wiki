@@ -16,6 +16,7 @@ Members Attending
 * Created article page
 * Created dashboard page
 * Started working on Use case diagram
+
 #Progress Going Forward
 * Final push to complete remaining tasks for Sprint 1.
 * Addressing any outstanding issues
