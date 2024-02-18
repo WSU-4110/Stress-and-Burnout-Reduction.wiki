@@ -13,5 +13,6 @@
 *Review of the work completed so far in Sprint 1.
 ## Progress Going Forward
 * Finish UML diagram
-* Discussion on adjustments needed to meet sprint goals.
-*Planning for the final stages of Sprint 1 and preparation for Sprint Review.
+* Discussion on adjustments needed to meet sprint goals
+*Planning for the final stages of Sprint 1  
+*preparation for Sprint 1 Review.
