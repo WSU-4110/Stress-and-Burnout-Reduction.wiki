@@ -12,53 +12,53 @@
 
 ## Create basic layout for forum
 
-Description: Design the initial layout for the forum section of the website.
+* Description: Design the initial layout for the forum section of the website.
 
-Owner: Noah
+* Owner: Noah
 
-Priority: Medium
+* Priority: Medium
 
-Story Points: 3
+* Story Points: 3
 
 ## Create and implement the article library page
 
-Description: Develop the page to display articles on stress management.
+* Description: Develop the page to display articles on stress management.
 
-Owner: Deboshree
+* Owner: Deboshree
 
-Priority: medium
+* Priority: medium
 
-Story Points: 2
+* Story Points: 2
 
 ##Create and implement the dashboard page
 
-Description: Design and implement the dashboard where users can track their progress.
+* Description: Design and implement the dashboard where users can track their progress.
 
-Owner: Deboshree
+* Owner: Deboshree
 
-Priority: High
+* Priority: High
 
-Story Points: 5
+* Story Points: 5
 
 ## Create and implement the Video Library
 
-Description: Develop the page to showcase videos related to stress relief techniques.
+* Description: Develop the page to showcase videos related to stress relief techniques.
 
-Owner: Carlos
+* Owner: Carlos
 
-Priority: Medium
+* Priority: Medium
 
-Story Points: 3
+* Story Points: 3
 
 ## Create and implement the Daily Interactive page
 
-Description: Design and implement interactive features for daily stress relief activities.
+* Description: Design and implement interactive features for daily stress relief activities.
 
-Owner: Ali
+* Owner: Ali
 
-Priority: medium
+* Priority: medium
 
-Story Points: 3
+* Story Points: 3
 
 ## Features to Continue Development
 
