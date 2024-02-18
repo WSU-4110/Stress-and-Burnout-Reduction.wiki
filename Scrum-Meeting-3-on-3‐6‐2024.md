@@ -1,9 +1,9 @@
 #Meeting Details
-#Members Attending
-Carlos
-Noah
-Deboshree
-Ali
+* Members Attending
+* Carlos
+* Noah
+* Deboshree
+* Ali
 
 #Previous Week Progress
 * Sprint 1 Plan Completed
@@ -14,7 +14,7 @@ Ali
 * Created empty forum page
 
 #Progress Going Forward
-* Finish use case diagram
+* start working on use case diagram
 * Review of the work completed so far in Sprint 1.
 * Discussion on adjustments needed to meet sprint goals.
 * Planning for the final stages of Sprint 1 and preparation for Sprint Review.
