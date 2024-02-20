@@ -10,7 +10,7 @@
 * Ali - 
 ## Tasks
 * Noah - Implement user meetup and general forums, ability to post comments and replies, meetup confirmation
-* Jesse - 
+* Jesse - Implement account page for user information display and alteration
 * Deboshree - 
 * Carlos - 
 * Ali - 
