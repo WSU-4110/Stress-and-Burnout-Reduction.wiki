@@ -1,11 +1,11 @@
-#Meeting Details
+# Meeting Details
 * Members Attending
 * Carlos
 * Noah
 * Deboshree
 * Ali
 
-#Previous Week Progress
+# Previous Week Progress
 * Sprint 1 Plan Completed
 * Started work on Login function
 * Started work on Profile function
@@ -13,7 +13,7 @@
 * Created main home page
 * Created empty forum page
 
-#Progress Going Forward
+# Progress Going Forward
 * start working on use case diagram
 * Review of the work completed so far in Sprint 1.
 * Discussion on adjustments needed to meet sprint goals.
