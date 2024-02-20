@@ -1,4 +1,4 @@
-#Meeting Details 
+# Meeting Details 
 Members Attending
 * Jesse
 * Noah 
@@ -6,14 +6,14 @@ Members Attending
 * Ali
 * Carlos
 
-#Previous Week Progress
+# Previous Week Progress
 
 * Finished database for user profile storage
 * Created more robust and flexible user login process
 * Created better process for user registration
 * Created basic user challenges webpage
 
-#Progress Going Forward
+# Progress Going Forward
 * Check Sprint 1 Plan and Backlog pages to keep up to date
 * Prepare for Sprint 1 presentation
 * Merge development branches into master
