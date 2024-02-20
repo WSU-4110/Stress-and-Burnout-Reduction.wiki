@@ -12,6 +12,7 @@ Members Attending
 * Created more robust and flexible user login process
 * Created better process for user registration
 * Created basic user challenges webpage
+* Submitted the group project diagram
 
 # Progress Going Forward
 * Check Sprint 1 Plan and Backlog pages to keep up to date
