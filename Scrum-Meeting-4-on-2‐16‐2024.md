@@ -1,11 +1,11 @@
-#Meeting Details 
+# Meeting Details 
 Members Attending
 * Carlos 
 * Noah 
 * Deboshree 
 * Ali
 
-#Previous Week Progress
+# Previous Week Progress
 
 * Sprint 1 Plan Completed
 * Started work on Login function
@@ -17,7 +17,7 @@ Members Attending
 * Created dashboard page
 * Started working on Use case diagram
 
-#Progress Going Forward
+# Progress Going Forward
 * Final push to complete remaining tasks for Sprint 1.
 * Addressing any outstanding issues
 * Final Review for sprint 1
