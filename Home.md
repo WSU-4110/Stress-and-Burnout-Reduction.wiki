@@ -15,6 +15,7 @@ The Stress-and-Burnout-Reduction website is designed as an interactive and infor
 * HTML
 * CSS
 * JavaScript
+* Cloudflare
 
 ## Agile Development:
 
