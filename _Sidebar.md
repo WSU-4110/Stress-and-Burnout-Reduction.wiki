@@ -15,3 +15,4 @@
 * [Scrum Meeting 3 - 2/13/2024](https://github.com/WSU-4110/Stress-and-Burnout-Reduction/wiki/Scrum-Meeting-3-on-2%E2%80%9013%E2%80%902024) 
 * [Scrum Meeting 4 - 2/16/2024](https://github.com/WSU-4110/Stress-and-Burnout-Reduction/wiki/Scrum-Meeting-4-on-2%E2%80%9016%E2%80%902024)
 * [Scrum Meeting 5 - 2/19/2024](https://github.com/WSU-4110/Stress-and-Burnout-Reduction/wiki/Scrum-Meeting-5-on-2%E2%80%9019%E2%80%902024)
+* [Scrum Meeting 6 - 2/22/2024](https://github.com/WSU-4110/Stress-and-Burnout-Reduction/wiki/Scrum-Meeting-6-on-2-22-2024)
