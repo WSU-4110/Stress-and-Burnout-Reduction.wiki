@@ -1,13 +1,14 @@
 # Meeting Details 
-Members Attending
+##Members Attending
 * Noah
 * Deboshree
 * Ali
+* 
 
-# Previous Week Progress
+## Previous Week Progress
 * Implemented forum layout and theme
 * Created post button that remains hidden when logged out
 
-# Progress Going Forward
+## Progress Going Forward
 * Implement storage and generation of forum pages
 * Implement method to connect to Cloudshare workers
