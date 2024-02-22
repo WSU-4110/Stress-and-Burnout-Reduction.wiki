@@ -1,5 +1,5 @@
 # Meeting Details 
-##Members Attending
+## Members Attending
 * Noah
 * Deboshree
 * Ali
