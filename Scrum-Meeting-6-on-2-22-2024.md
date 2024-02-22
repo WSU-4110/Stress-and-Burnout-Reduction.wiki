@@ -3,7 +3,7 @@
 * Noah
 * Deboshree
 * Ali
-* 
+* Jesse
 
 ## Previous Week Progress
 * Implemented forum layout and theme
