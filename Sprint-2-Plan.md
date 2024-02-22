@@ -5,12 +5,12 @@
 ## Feature Progress
 * Noah - FR10, FR11
 * Jesse - 
-* Deboshree - 
+* Deboshree - FR7,FR13
 * Carlos - 
 * Ali - 
 ## Tasks
 * Noah - Implement user meetup and general forums, ability to post comments and replies, meetup confirmation
 * Jesse - Implement account page for user information display and alteration
-* Deboshree - 
+* Deboshree - Implement guided meditation sessions and relaxing sound library page
 * Carlos - 
 * Ali - 
