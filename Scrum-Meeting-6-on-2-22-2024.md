@@ -4,6 +4,7 @@
 * Deboshree
 * Ali
 * Jesse
+* Carlos
 
 ## Previous Week Progress
 * Implemented forum layout and theme
