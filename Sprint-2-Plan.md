@@ -6,11 +6,11 @@
 * Noah - FR10, FR11
 * Jesse - 
 * Deboshree - FR7,FR13
-* Carlos - 
+* Carlos - FR6
 * Ali - 
 ## Tasks
 * Noah - Implement user meetup and general forums, ability to post comments and replies, meetup confirmation
 * Jesse - Implement account page for user information display and alteration
 * Deboshree - Implement guided meditation sessions and relaxing sound library page
-* Carlos - 
+* Carlos - Implement a page for timers with specialized sections for certain activities
 * Ali - 
