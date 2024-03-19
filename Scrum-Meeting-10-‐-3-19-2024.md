@@ -3,6 +3,7 @@
 * Noah
 * Deboshree
 * Jesse
+* Ali
 
 ## Previous Week Progress
 * Finished implementation of forum post storage for meetup forum
