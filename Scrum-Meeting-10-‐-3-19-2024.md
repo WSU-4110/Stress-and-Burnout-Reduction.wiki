@@ -4,6 +4,7 @@
 * Deboshree
 * Jesse
 * Ali
+* Carlos
 
 ## Previous Week Progress
 * Finished implementation of forum post storage for meetup forum
