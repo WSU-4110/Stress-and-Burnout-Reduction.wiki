@@ -4,6 +4,7 @@
 * Deboshree
 * Jesse
 * Carlos
+* Ali
 
 ## Previous Week Progress
 * Finished Sprint 2 feature implementation
