@@ -7,7 +7,7 @@
 * Jesse - 
 * Deboshree - 
 * Carlos - 
-* Ali - 
+* Ali - FR8, FR9
 ## Tasks
 * Noah - 
 * Jesse - 
