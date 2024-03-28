@@ -13,4 +13,4 @@
 * Jesse - 
 * Deboshree - 
 * Carlos - 
-* Ali - 
+* Ali - Finish implementing Daily Interactive and polish. Implement daily streak counter.
