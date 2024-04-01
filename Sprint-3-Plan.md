@@ -11,6 +11,6 @@
 ## Tasks
 * Noah - 
 * Jesse - 
-* Deboshree - 
+* Deboshree - Begin working on FR15 ( Wellness Challenges)
 * Carlos - 
 * Ali - Finish implementing Daily Interactive and polish. Implement daily streak counter.
