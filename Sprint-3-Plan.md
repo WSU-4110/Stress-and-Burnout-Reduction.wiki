@@ -5,12 +5,12 @@
 ## Feature Progress
 * Noah - 
 * Jesse - 
-* Deboshree - 
+* Deboshree - F15
 * Carlos - 
 * Ali - FR8, FR9
 ## Tasks
 * Noah - 
 * Jesse - 
-* Deboshree - Begin working on FR15 ( Wellness Challenges)
+* Deboshree - Begin working on Wellness Challenges Feature Implementation and overall revision of existing features to address any issues or improvements identified.
 * Carlos - 
 * Ali - Finish implementing Daily Interactive and polish. Implement daily streak counter.
