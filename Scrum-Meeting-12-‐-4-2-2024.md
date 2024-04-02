@@ -4,7 +4,6 @@
 * Deboshree
 * Jesse
 * Carlos
-* Ali
 
 ## Previous Week Progress
 * Implemented a time variable for meetup posts
