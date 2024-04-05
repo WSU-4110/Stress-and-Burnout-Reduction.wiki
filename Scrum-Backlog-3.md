@@ -1,7 +1,7 @@
 ## Backlog 3
-Features to Complete and Implement
-** FR10, FR11
-** Description: Final testing and fixing any issues 
+## Features to Complete and Implement
+* FR10, FR11
+* Description: Final testing and fixing any issues 
 *Owner: Noah
 *Tasks
 *Work on user meetup and general forums.
