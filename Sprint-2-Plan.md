@@ -4,7 +4,7 @@
 * Implement other features on the website 
 ## Feature Progress
 * Noah - FR10, FR11
-* Jesse - 
+* Jesse - FR16
 * Deboshree - FR7,FR13
 * Carlos - FR6
 * Ali - FR8
