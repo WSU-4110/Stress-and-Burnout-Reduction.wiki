@@ -1,12 +1,12 @@
 ## Backlog 3
 Features to Complete and Implement
-FR10, FR11
-Description: Final testing and fixing any issues 
-Owner: Noah
-Tasks
-Work on user meetup and general forums.
-Enable posting comments and replies.
-keep implementing the meetup confirmation feature.
+*FR10, FR11
+*Description: Final testing and fixing any issues 
+*Owner: Noah
+*Tasks
+*Work on user meetup and general forums.
+*Enable posting comments and replies.
+*keep implementing the meetup confirmation feature.
 
 Implement account page for user information display and alteration (Feature ID: FR11)
 Description: Keep Implementing the page for users to view and modify their account information.
