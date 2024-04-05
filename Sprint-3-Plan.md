@@ -5,12 +5,12 @@
 ## Feature Progress
 * Noah - FR10, FR11
 * Jesse - 
-* Deboshree - FR15
+* Deboshree - FR15, FR12, FR13, FR2 and FR7
 * Carlos - FR3, FR6
 * Ali - FR8, FR9
 ## Tasks
 * Noah - Implement retrieval of posts from Cloudflare, and displaying comments
 * Jesse - 
-* Deboshree - Begin working on Wellness Challenges Feature Implementation and overall revision of existing features to address any issues or improvements identified.
+* Deboshree - Begin working on Wellness Challenges Feature Implementation and overall revision of existing features to address any issues or improve functionality, 
 * Carlos - Implement video library server and finish creating timers page
 * Ali - Finish implementing Daily Interactive and polish. Implement daily streak counter.
