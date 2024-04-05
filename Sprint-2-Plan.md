@@ -1,7 +1,7 @@
 # Sprint 2 Planning and Meetings
 ## Basic Plan
 * Implement required forums
-* 
+* Implement other features on the website 
 ## Feature Progress
 * Noah - FR10, FR11
 * Jesse - 
