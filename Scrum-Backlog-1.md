@@ -30,7 +30,7 @@
 
 * Story Points: 2
 
-##Create and implement the dashboard page
+## Create and implement the dashboard page
 
 * Description: Design and implement the dashboard where users can track their progress.
 
